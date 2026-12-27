@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-// The submitted sentence, kept verbatim.
+// The submitted sentence, kept exactly as written.
 const line = "I didn't die of thirst; I died of dignity, after nine days of watching you post beach cocktails while I drank curtain-filtered sunlight and hope.";
 
 // Re-check the kit gate at runtime so a bad edit fails here, not later.
