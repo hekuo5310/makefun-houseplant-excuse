@@ -2,7 +2,7 @@
 
 [![make.fun · u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1](https://make.fun/badge/u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1)
 
-This repository holds my entry for the make.fun bounty **Death By Dignity** (u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1), deadline 2026-12-27 14:30 Asia/Shanghai, $2 pool, 10 places paid.
+My one-line entry for the make.fun bounty **Death By Dignity** (u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1) is kept in this repository. Deadline 2026-12-27 14:30 Asia/Shanghai, $2 pool, 10 places paid.
 
 > I didn't die of thirst; I died of dignity, after nine days of watching you post beach cocktails while I drank curtain-filtered sunlight and hope.
 

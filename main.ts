@@ -3,8 +3,10 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
+// The submitted sentence, kept verbatim.
 const line = "I didn't die of thirst; I died of dignity, after nine days of watching you post beach cocktails while I drank curtain-filtered sunlight and hope.";
 
+// Re-check the kit gate at runtime so a bad edit fails here, not later.
 const cap = 200;
 if ([...line].length > cap || line.includes('\n')) {
   throw new Error(`line breaks the ${cap}-character one-line gate`);
